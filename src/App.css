@@ -1,0 +1,61 @@
+/* Make the app container fill the entire viewport */
+.App {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* Hide scrollbars */
+}
+
+/* Basic reset and background color for the page */
+body {
+  margin: 0;
+  background-color: #101010; /* A dark background helps the 3D scene stand out */
+}
+
+/* Styles for the animation controls */
+.controls {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 100; /* Ensure controls are on top of the canvas */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.controls button,
+.controls select,
+.file-upload-label {
+  padding: 8px 16px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: 1px solid white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 14px;
+}
+
+.controls button:hover,
+.controls select:hover,
+.file-upload-label:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Specific style for the add button to make it a bit smaller and square-like */
+.add-btn {
+  padding: 8px 12px;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.controls hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin: 5px 0;
+}
