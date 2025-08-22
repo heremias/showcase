@@ -1,0 +1,73 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #2a2a2a;
+  padding: 20px 30px;
+  border-radius: 8px;
+  color: white;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  font-family: sans-serif;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  background-color: #444;
+  border: 1px solid #666;
+  color: white;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box; /* Ensure padding doesn't affect width */
+}
+
+.form-group input[type="file"] {
+    color: #ccc;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 10px 16px;
+  background-color: rgba(0, 123, 255, 0.7);
+  color: white;
+  border: 1px solid rgba(0, 123, 255, 0.9);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.modal-content button:hover {
+  background-color: rgba(0, 123, 255, 1);
+}
+
