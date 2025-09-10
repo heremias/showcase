@@ -1,0 +1,32 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "d663b1cce865c17f3e265d2fb62dc284"
+name = "Empostor"
+application_url = "https://salad-violence-essentially-chapel.trycloudflare.com"
+embedded = true
+handle = "empostor"
+
+[build]
+include_config_on_deploy = true
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2025-07"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/webhooks/app/uninstalled"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/scopes_update" ]
+  uri = "/webhooks/app/scopes_update"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products"
+
+[auth]
+redirect_urls = ["https://salad-violence-essentially-chapel.trycloudflare.com/auth/callback", "https://salad-violence-essentially-chapel.trycloudflare.com/auth/shopify/callback", "https://salad-violence-essentially-chapel.trycloudflare.com/api/auth/callback"]
+
+[pos]
+embedded = false
